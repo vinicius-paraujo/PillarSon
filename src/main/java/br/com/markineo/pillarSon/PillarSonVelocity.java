@@ -20,10 +20,7 @@ public class PillarSonVelocity {
 
     @Subscribe
     public void onProxyInitialize(ProxyInitializeEvent event) {
-        logger.info("Initializing PillarSon on Velocity...");
-        PillarProvider.get().messaging().listen(IslandProtocol.ISLAND_LOADED, (envelope, context, codec) -> {
-            IslandProtocol.IslandLoaded payload = codec.decodePayload(envelope, IslandProtocol.IslandLoaded.class);
-            logger.info("[Network Alert] Island {} was just loaded on {}!", payload.islandId(), payload.serverId());
-        });
+        PillarProvider.get().messaging().listen(IslandProtocol.ISLAND_LOADED, (payload, context) ->
+                logger.info("Island {} was claimed by {}", payload.islandId(), context.senderId()));
     }
 }

@@ -1,8 +1,9 @@
 name: PillarSon
-version: '1.0'
+version: '${version}'
 main: br.com.markineo.pillarSon.PillarSon
 api-version: '1.21'
 depend: [Pillar]
 commands:
   loadisland:
-    description: "Carrega uma ilha de Skyblock com exclusividade na rede (ex: /loadisland 123)"
+    description: "Claims network-wide exclusive ownership of a Skyblock island (e.g. /loadisland 123)"
+    usage: "/loadisland <islandId>"
