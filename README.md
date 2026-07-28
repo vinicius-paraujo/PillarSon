@@ -14,7 +14,7 @@ Pillar is about making servers talk to each other well. That sounds like a small
 
 Take a concrete case. Your network has several Skyblock servers, and someone asks to load island `123`.
 
-Which server loads it? If two players ask at the same moment and land on different servers, both will happily load the same island. Both accept edits. One copy wins when the world saves, and the other quietly disappears — duplicated items, reverted builds, and a support ticket nobody can reproduce.
+Which server loads it? If two players ask at the same moment and land on different servers, both will happily load the same island. Both accept edits. One copy wins when the world saves, and the other quietly disappears, duplicated items, reverted builds.
 
 The servers need to agree on a single owner before anyone touches the world. Pillar gives you that agreement.
 
