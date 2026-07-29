@@ -6,7 +6,7 @@ import com.velocitypowered.api.event.proxy.ProxyInitializeEvent;
 import com.velocitypowered.api.plugin.Dependency;
 import com.velocitypowered.api.plugin.Plugin;
 import org.slf4j.Logger;
-import javax.inject.Inject;
+import com.google.inject.Inject;
 
 @Plugin(id = "pillarson", name = "PillarSon", version = "1.0", dependencies = {@Dependency(id = "pillar")})
 public class PillarSonVelocity {
